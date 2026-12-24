@@ -1,8 +1,8 @@
 class Recto < Formula
   desc "Minimal EPUB reader: two pages side by side, opened from the shell"
   homepage "https://poitch.github.io/recto/"
-  url "https://github.com/poitch/recto/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "2be8d353d465f22d75f31a5eb7e7f444142707bc0d88846106f4d88b67131c59"
+  url "https://github.com/poitch/recto/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "f1c6b3d315939819b01adca9989509b20a71f3879e2edee8073f6db4d78024db"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/poitch/recto.git", branch: "main"
 
